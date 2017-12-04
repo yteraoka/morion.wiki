@@ -17,3 +17,12 @@ python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver 0.0.0.0:8000
 ```
+
+# Client setup
+
+## CentOS 7
+
+```
+curl -fsSL https://repo.stns.jp/scripts/yum-repo.sh | sh
+sudo yum -y install stns libnss-stns libpam-stns nscd
+```
