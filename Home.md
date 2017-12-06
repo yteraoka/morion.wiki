@@ -28,6 +28,7 @@ sudo yum -y install stns libnss-stns libpam-stns nscd policycoreutils-python
 echo 'session    required     pam_mkhomedir.so skel=/etc/skel/ umask=0022' | sudo tee -a /etc/pam.d/sshd
 sudo semanage permissive -a sshd_t
 sudo semanage permissive -a chkpwd_t
+sudo semanage permissive -a nscd_t
 ```
 
 ```
